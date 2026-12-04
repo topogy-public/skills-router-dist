@@ -1,0 +1,8 @@
+{
+  "name": "skills-router",
+  "version": "1.3.0",
+  "description": "Router runtime: catches workflow moments as a session unfolds and enacts the right skill or context — by nudge, hard gate, or inline injection.",
+  "hooks": "./hooks/hooks.json",
+  "skills": "./codex-skills/",
+  "mcpServers": "./codex-mcp.json"
+}
