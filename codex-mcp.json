@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "router": {
+      "command": "python3",
+      "args": ["./hooks/mcp_server.py"],
+      "cwd": ".",
+      "env": { "SKILLS_ROUTER_CODEX_MCP": "1" }
+    }
+  }
+}
